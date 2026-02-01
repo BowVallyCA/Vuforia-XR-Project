@@ -66,3 +66,9 @@ crashlytics-build.properties
 
 # JetBrains Rider
 .idea/
+
+Assets/Editor/Migration/AddVuforiaEnginePackage.cs
+
+Assets/Editor/Migration/AddVuforiaEnginePackage.cs.meta
+
+Packages/com.ptc.vuforia.engine-11.4.4.tgz
